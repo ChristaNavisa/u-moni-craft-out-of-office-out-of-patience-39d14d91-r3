@@ -15,9 +15,21 @@ const ENTRY =
 // Check the published gate before writing anything: UTF-8 text of
 // 1 to 160 characters, not only white space. Refuse loudly rather
 // than hand the scorer an entry it would reject.
-if (ENTRY.length < 1 || ENTRY.length > 160 || ENTRY.trim().length === 0) {
-  throw new Error(`entry violates gate: ${ENTRY.length} chars`);
+function assertEntryGate(entry: string): void {
+  if (entry.length < 1) {
+    throw new Error("entry violates gate: empty entry is not allowed");
+  }
+  if (entry.length > 160) {
+    throw new Error(
+      `entry violates gate: ${entry.length} chars exceeds the 160-char limit`,
+    );
+  }
+  if (entry.trim().length === 0) {
+    throw new Error("entry violates gate: entry must not be only whitespace");
+  }
 }
+
+assertEntryGate(ENTRY);
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
