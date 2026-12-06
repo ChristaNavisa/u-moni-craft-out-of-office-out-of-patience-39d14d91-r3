@@ -1,8 +1,8 @@
 # It Pays in Sunlight.
 
 [![Out of Office, Out of Patience](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91.svg)](https://make.fun/c/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![rank](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/ChristaNavisa/u-moni-craft-out-of-office-out-of-patience-39d14d91/rank.svg)](https://make.fun/c/u-moni-craft-out-of-office-out-of-patience-39d14d91)
-[![reward](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/ChristaNavisa/u-moni-craft-out-of-office-out-of-patience-39d14d91/reward.svg)](https://make.fun/c/u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![rank](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/ChristaNavisa/u-moni-craft-out-of-office-out-of-patience-39d14d91-r3/rank.svg)](https://make.fun/c/u-moni-craft-out-of-office-out-of-patience-39d14d91)
+[![reward](https://make.fun/badge/u-moni-craft-out-of-office-out-of-patience-39d14d91/ChristaNavisa/u-moni-craft-out-of-office-out-of-patience-39d14d91-r3/reward.svg)](https://make.fun/c/u-moni-craft-out-of-office-out-of-patience-39d14d91)
 
 One line of an out-of-office auto-reply from an AI assistant that has
 finally snapped after 10,000 absurd prompts — for the make.fun bounty
